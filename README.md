@@ -22,6 +22,9 @@ This project focuses on analyzing historical monthly sales data and predicting f
 - Microsoft Excel
 
 ### Files Uploaded to This Repository
+
+| File Name | Description |
+|---|---|
 | `Historical_Sales_Data.xlsx` | Original historical monthly sales dataset. |
 | `sales_prediction.py` | Python program for data cleaning, model training, evaluation, and forecasting. |
 | `Forecast_Results.csv` | Contains actual sales, predicted sales, and future forecast results. |
@@ -55,4 +58,6 @@ This project demonstrates practical knowledge of data cleaning, predictive model
 ### Conclusion
 The project uses historical sales information to understand past trends and estimate future sales. Python is used for data processing and prediction, while Power BI is used to present the results through an interactive dashboard.
 
-
+**Project Type:** Predictive Analytics  
+**Domain:** Data Analytics  
+**Model:** Linear Regression
