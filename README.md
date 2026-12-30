@@ -25,7 +25,6 @@ This project uses historical monthly sales data to predict future sales trends u
 - `Forecast_Results.csv` – Forecast output.
 - `Model_Accuracy.csv` – Model evaluation results.
 - `Monthly_Sales_Prediction_Dashboard.pbix` – Power BI dashboard.
-- `Dashboard_Report.pdf` – Dashboard report.
 
 ## Expected Outcome
 To understand predictive modelling, historical trend analysis, machine learning and data-driven sales forecasting.
